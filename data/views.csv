@@ -253,6 +253,7 @@ stufield/App-AdatConc,2026-12-06,0,0
 stufield/App-AdatConc,2026-12-07,0,0
 stufield/App-AdatConc,2026-12-08,0,0
 stufield/App-AdatConc,2026-12-09,0,0
+stufield/App-AdatConc,2026-12-10,0,0
 stufield/art-lab-manual,2026-08-05,0,0
 stufield/art-lab-manual,2026-08-06,0,0
 stufield/art-lab-manual,2026-08-07,0,0
@@ -380,6 +381,7 @@ stufield/art-lab-manual,2026-12-06,0,0
 stufield/art-lab-manual,2026-12-07,0,0
 stufield/art-lab-manual,2026-12-08,0,0
 stufield/art-lab-manual,2026-12-09,0,0
+stufield/art-lab-manual,2026-12-10,0,0
 stufield/calcr,2026-08-05,0,0
 stufield/calcr,2026-08-06,0,0
 stufield/calcr,2026-08-07,0,0
@@ -507,6 +509,7 @@ stufield/calcr,2026-12-06,0,0
 stufield/calcr,2026-12-07,0,0
 stufield/calcr,2026-12-08,0,0
 stufield/calcr,2026-12-09,0,0
+stufield/calcr,2026-12-10,0,0
 stufield/careers,2026-08-04,0,0
 stufield/careers,2026-08-05,0,0
 stufield/careers,2026-08-06,0,0
@@ -632,6 +635,7 @@ stufield/careers,2026-12-06,0,0
 stufield/careers,2026-12-07,0,0
 stufield/careers,2026-12-08,0,0
 stufield/careers,2026-12-09,0,0
+stufield/careers,2026-12-10,0,0
 stufield/code-works,2026-08-04,0,0
 stufield/code-works,2026-08-05,0,0
 stufield/code-works,2026-08-06,0,0
@@ -1273,6 +1277,7 @@ stufield/enveda,2026-12-06,0,0
 stufield/enveda,2026-12-07,0,0
 stufield/enveda,2026-12-08,0,0
 stufield/enveda,2026-12-09,0,0
+stufield/enveda,2026-12-10,0,0
 stufield/featureselectr,2026-08-04,0,0
 stufield/featureselectr,2026-08-05,0,0
 stufield/featureselectr,2026-08-06,11,3
@@ -2418,6 +2423,7 @@ stufield/illumina-senior-bioinformatics,2026-12-06,0,0
 stufield/illumina-senior-bioinformatics,2026-12-07,0,0
 stufield/illumina-senior-bioinformatics,2026-12-08,0,0
 stufield/illumina-senior-bioinformatics,2026-12-09,0,0
+stufield/illumina-senior-bioinformatics,2026-12-10,0,0
 stufield/libml,2026-08-04,0,0
 stufield/libml,2026-08-05,0,0
 stufield/libml,2026-08-06,0,0
@@ -2672,6 +2678,7 @@ stufield/megaverse,2026-12-06,0,0
 stufield/megaverse,2026-12-07,0,0
 stufield/megaverse,2026-12-08,0,0
 stufield/megaverse,2026-12-09,0,0
+stufield/megaverse,2026-12-10,0,0
 stufield/mehan-scripts,2026-08-01,0,0
 stufield/mehan-scripts,2026-08-02,0,0
 stufield/mehan-scripts,2026-08-03,0,0
@@ -3580,6 +3587,7 @@ stufield/ny-mets,2026-12-06,0,0
 stufield/ny-mets,2026-12-07,0,0
 stufield/ny-mets,2026-12-08,0,0
 stufield/ny-mets,2026-12-09,0,0
+stufield/ny-mets,2026-12-10,0,0
 stufield/packages-report,2026-08-04,0,0
 stufield/packages-report,2026-08-05,0,0
 stufield/packages-report,2026-08-06,0,0
@@ -3960,6 +3968,7 @@ stufield/plumber-api-example,2026-12-06,0,0
 stufield/plumber-api-example,2026-12-07,0,0
 stufield/plumber-api-example,2026-12-08,0,0
 stufield/plumber-api-example,2026-12-09,0,0
+stufield/plumber-api-example,2026-12-10,0,0
 stufield/power,2026-08-04,0,0
 stufield/power,2026-08-05,0,0
 stufield/power,2026-08-06,0,0
@@ -4494,6 +4503,7 @@ stufield/red-sox,2026-12-06,0,0
 stufield/red-sox,2026-12-07,0,0
 stufield/red-sox,2026-12-08,0,0
 stufield/red-sox,2026-12-09,0,0
+stufield/red-sox,2026-12-10,0,0
 stufield/repo-views,2026-08-05,0,0
 stufield/repo-views,2026-08-06,0,0
 stufield/repo-views,2026-08-07,0,0
@@ -5128,6 +5138,7 @@ stufield/sandbox,2026-12-06,0,0
 stufield/sandbox,2026-12-07,0,0
 stufield/sandbox,2026-12-08,0,0
 stufield/sandbox,2026-12-09,0,0
+stufield/sandbox,2026-12-10,0,0
 stufield/slide-template,2026-08-04,0,0
 stufield/slide-template,2026-08-05,0,0
 stufield/slide-template,2026-08-06,0,0
@@ -5382,6 +5393,7 @@ stufield/soma-dump,2026-12-06,0,0
 stufield/soma-dump,2026-12-07,0,0
 stufield/soma-dump,2026-12-08,0,0
 stufield/soma-dump,2026-12-09,0,0
+stufield/soma-dump,2026-12-10,0,0
 stufield/SomaDataIO,2026-08-04,0,0
 stufield/SomaDataIO,2026-08-05,2,2
 stufield/SomaDataIO,2026-08-06,0,0
@@ -6274,6 +6286,7 @@ stufield/tar-backup,2026-12-06,0,0
 stufield/tar-backup,2026-12-07,0,0
 stufield/tar-backup,2026-12-08,0,0
 stufield/tar-backup,2026-12-09,0,0
+stufield/tar-backup,2026-12-10,0,0
 stufield/tech-interview-coding,2026-08-04,0,0
 stufield/tech-interview-coding,2026-08-05,0,0
 stufield/tech-interview-coding,2026-08-06,0,0
@@ -6912,6 +6925,7 @@ stufield/tools,2026-12-06,0,0
 stufield/tools,2026-12-07,0,0
 stufield/tools,2026-12-08,0,0
 stufield/tools,2026-12-09,0,0
+stufield/tools,2026-12-10,0,0
 stufield/White-Pine-Blister-Rust,2026-08-04,0,0
 stufield/White-Pine-Blister-Rust,2026-08-05,0,0
 stufield/White-Pine-Blister-Rust,2026-08-06,0,0
